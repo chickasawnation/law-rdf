@@ -1,0 +1,121 @@
+{
+  "data": [
+    {
+      "doc": "Chickasaw Nation Code",
+      "path": "\u00a72-1001.3",
+      "ptag": "section",
+      "cite": "Section 2-1001.3",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/nsn/chickasaw/legislature/code/2-1001.3",
+      "doc_mpath": "Chickasaw Nation Code|2|10|A|2-1001.3|",
+      "lib_mpath": "chickasawnation/law-rdf|",
+      "reason": null
+    },
+    {
+      "doc": "Chickasaw Nation Code",
+      "path": "\u00a72-401.9",
+      "ptag": "section",
+      "cite": "Section 2-401.9",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/nsn/chickasaw/legislature/code/2-401.9",
+      "doc_mpath": "Chickasaw Nation Code|2|4|A|2-401.9|",
+      "lib_mpath": "chickasawnation/law-rdf|",
+      "reason": null
+    },
+    {
+      "doc": "Chickasaw Nation Code",
+      "path": "5|1|A|attachments|APPENDIX-A-RULES-OF-PROFESSIONAL-CONDUCT-FOR-ATTORNEYS|DEFINITIONS",
+      "ptag": "container",
+      "cite": "APPENDIX-A-RULES-OF-PROFESSIONAL-CONDUCT-FOR-ATTORNEYS, DEFINITIONS",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/nsn/chickasaw/legislature/code/5/1/A/attachments/appendix-a-rules-of-professional-conduct-for-attorneys#definitions",
+      "doc_mpath": "Chickasaw Nation Code|5|1|A|attachments|appendix-a-rules-of-professional-conduct-for-attorneys|definitions|",
+      "lib_mpath": "chickasawnation/law-rdf|",
+      "reason": null
+    },
+    {
+      "doc": "Chickasaw Nation Code",
+      "path": "5|1|A|attachments|APPENDIX-A-RULES-OF-PROFESSIONAL-CONDUCT-FOR-ATTORNEYS|RULES|The-following-Rules-of-Professional-Conduct-regard-general-provisions:|1.10",
+      "ptag": "section",
+      "cite": "APPENDIX-A-RULES-OF-PROFESSIONAL-CONDUCT-FOR-ATTORNEYS, RULES, The following Rules of Professional Conduct regard general provisions:, Rule 1.10",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/nsn/chickasaw/legislature/code/5/1/A/attachments/appendix-a-rules-of-professional-conduct-for-attorneys#rules/the-following-rules-of-professional-conduct-regard-general-provisions/1.10",
+      "doc_mpath": "Chickasaw Nation Code|5|1|A|attachments|appendix-a-rules-of-professional-conduct-for-attorneys|rules|the-following-rules-of-professional-conduct-regard-general-provisions|1.10|",
+      "lib_mpath": "chickasawnation/law-rdf|",
+      "reason": null
+    },
+    {
+      "doc": "Chickasaw Nation Code",
+      "path": "5|1|A|attachments|APPENDIX-A-RULES-OF-PROFESSIONAL-CONDUCT-FOR-ATTORNEYS|RULES|The-following-Rules-of-Professional-Conduct-regard-general-provisions:|1.5",
+      "ptag": "section",
+      "cite": "APPENDIX-A-RULES-OF-PROFESSIONAL-CONDUCT-FOR-ATTORNEYS, RULES, The following Rules of Professional Conduct regard general provisions:, Rule 1.5",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/nsn/chickasaw/legislature/code/5/1/A/attachments/appendix-a-rules-of-professional-conduct-for-attorneys#rules/the-following-rules-of-professional-conduct-regard-general-provisions/1.5",
+      "doc_mpath": "Chickasaw Nation Code|5|1|A|attachments|appendix-a-rules-of-professional-conduct-for-attorneys|rules|the-following-rules-of-professional-conduct-regard-general-provisions|1.5|",
+      "lib_mpath": "chickasawnation/law-rdf|",
+      "reason": null
+    },
+    {
+      "doc": "PR43-004",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element effective"
+      ],
+      "url": "/us/nsn/chickasaw/legislature/resolutions/PR43/PR43-004",
+      "doc_mpath": "PR43-004|",
+      "lib_mpath": "chickasawnation/law-rdf|us/nsn/chickasaw/legislature/resolutions|PR43|",
+      "reason": null
+    },
+    {
+      "doc": "PR43-005",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element effective"
+      ],
+      "url": "/us/nsn/chickasaw/legislature/resolutions/PR43/PR43-005",
+      "doc_mpath": "PR43-005|",
+      "lib_mpath": "chickasawnation/law-rdf|us/nsn/chickasaw/legislature/resolutions|PR43|",
+      "reason": null
+    },
+    {
+      "doc": "PR43-006",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element effective"
+      ],
+      "url": "/us/nsn/chickasaw/legislature/resolutions/PR43/PR43-006",
+      "doc_mpath": "PR43-006|",
+      "lib_mpath": "chickasawnation/law-rdf|us/nsn/chickasaw/legislature/resolutions|PR43|",
+      "reason": null
+    }
+  ],
+  "publication_name": "publication/2026-08-25",
+  "codified_date": "2026-04-20",
+  "reasons": {
+    "PR43-004": [
+      "effective"
+    ],
+    "PR43-005": [
+      "effective"
+    ],
+    "PR43-006": [
+      "effective"
+    ]
+  }
+}
