@@ -1,0 +1,37 @@
+{
+  "data": [
+    {
+      "statuses": [
+        "Element changed"
+      ],
+      "name": "PR43",
+      "url": "/us/nsn/chickasaw/legislature/resolutions/PR43",
+      "lib_mpath": "chickasawnation/law-rdf|us/nsn/chickasaw/legislature/resolutions|PR43|",
+      "docs_changes": {
+        "PR43-003": "Element added"
+      },
+      "colls_changes": {},
+      "ptag": "collection"
+    },
+    {
+      "doc": "PR43-003",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/nsn/chickasaw/legislature/resolutions/PR43/PR43-003",
+      "doc_mpath": "PR43-003|",
+      "lib_mpath": "chickasawnation/law-rdf|us/nsn/chickasaw/legislature/resolutions|PR43|",
+      "reason": null
+    }
+  ],
+  "publication_name": "publication/2026-08-30",
+  "codified_date": "2026-03-20",
+  "reasons": {
+    "PR43-003": [
+      "created"
+    ]
+  }
+}
