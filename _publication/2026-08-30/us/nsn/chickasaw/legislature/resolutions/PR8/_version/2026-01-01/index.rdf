@@ -1,0 +1,41 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:oll="https://open.law/us/ngo/oll/_ontology/v0.1/ontology.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+  <rdf:Description rdf:about="https://law.chickasaw.net/_publication/2026-08-30/_date/2026-01-01/us/nsn/chickasaw/legislature/resolutions/PR8">
+    <dcterms:isVersionOf rdf:resource="https://law.chickasaw.net/_publication/2026-08-30/us/nsn/chickasaw/legislature/resolutions/PR8"/>
+    <rdf:type rdf:resource="https://open.law/us/ngo/oll/_ontology/v0.1/ontology.owl#CollectionVersion"/>
+    <rdfs:label xml:lang="en">Session 8 (FY90-91)</rdfs:label>
+    <oll:codifiedDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-01-01</oll:codifiedDate>
+    <oll:hasChanges rdf:resource="https://law.chickasaw.net/_publication/2026-08-30/_date/2026-01-01/us/nsn/chickasaw/legislature/resolutions/PR8/_changes"/>
+    <oll:hasElements rdf:resource="https://law.chickasaw.net/_publication/2026-08-30/_date/2026-01-01/us/nsn/chickasaw/legislature/resolutions/PR8/_elements"/>
+    <oll:isPartOfPublication rdf:resource="https://law.chickasaw.net/_publication/2026-08-30"/>
+    <oll:libraryMaterializedPath xml:lang="en">chickasawnation/law-rdf|us/nsn/chickasaw/legislature/resolutions|PR8|</oll:libraryMaterializedPath>
+    <oll:name xml:lang="en">PR8</oll:name>
+    <oll:ptag xml:lang="en">collection</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/nsn/chickasaw/legislature/resolutions/PR8</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://law.chickasaw.net/_publication/2026-08-30/_date/2026-01-01/us/nsn/chickasaw/legislature/resolutions/PR8/_changes">
+    <rdf:_1 rdf:resource="https://law.chickasaw.net/_publication/2026-08-30/_date/2026-01-01/us/nsn/chickasaw/legislature/resolutions/PR8/PR8-002"/>
+    <rdf:_2 rdf:resource="https://law.chickasaw.net/_publication/2026-08-30/_date/2026-01-01/us/nsn/chickasaw/legislature/resolutions/PR8/PR8-003"/>
+    <rdf:_3 rdf:resource="https://law.chickasaw.net/_publication/2026-08-30/_date/2026-01-01/us/nsn/chickasaw/legislature/resolutions/PR8/PR8-005"/>
+    <rdf:_4 rdf:resource="https://law.chickasaw.net/_publication/2026-08-30/_date/2026-01-01/us/nsn/chickasaw/legislature/resolutions/PR8/PR8-007"/>
+    <rdf:_5 rdf:resource="https://law.chickasaw.net/_publication/2026-08-30/_date/2026-01-01/us/nsn/chickasaw/legislature/resolutions/PR8/PR8-009"/>
+    <rdf:_6 rdf:resource="https://law.chickasaw.net/_publication/2026-08-30/_date/2026-01-01/us/nsn/chickasaw/legislature/resolutions/PR8/PR8-010"/>
+    <rdf:_7 rdf:resource="https://law.chickasaw.net/_publication/2026-08-30/_date/2026-01-01/us/nsn/chickasaw/legislature/resolutions/PR8/PR8-013"/>
+    <rdf:_8 rdf:resource="https://law.chickasaw.net/_publication/2026-08-30/_date/2026-01-01/us/nsn/chickasaw/legislature/resolutions/PR8/PR8-014"/>
+    <rdf:_9 rdf:resource="https://law.chickasaw.net/_publication/2026-08-30/_date/2026-01-01/us/nsn/chickasaw/legislature/resolutions/PR8/PR8-015"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Bag"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://law.chickasaw.net/_publication/2026-08-30/_date/2026-01-01/us/nsn/chickasaw/legislature/resolutions/PR8/_elements">
+    <rdf:_10 rdf:resource="https://law.chickasaw.net/us/nsn/chickasaw/legislature/resolutions/PR8/PR8-002"/>
+    <rdf:_1 xml:lang="en">Session 8 (FY90-91)</rdf:_1>
+    <rdf:_2 rdf:resource="https://law.chickasaw.net/us/nsn/chickasaw/legislature/resolutions/PR8/PR8-015"/>
+    <rdf:_3 rdf:resource="https://law.chickasaw.net/us/nsn/chickasaw/legislature/resolutions/PR8/PR8-014"/>
+    <rdf:_4 rdf:resource="https://law.chickasaw.net/us/nsn/chickasaw/legislature/resolutions/PR8/PR8-013"/>
+    <rdf:_5 rdf:resource="https://law.chickasaw.net/us/nsn/chickasaw/legislature/resolutions/PR8/PR8-010"/>
+    <rdf:_6 rdf:resource="https://law.chickasaw.net/us/nsn/chickasaw/legislature/resolutions/PR8/PR8-009"/>
+    <rdf:_7 rdf:resource="https://law.chickasaw.net/us/nsn/chickasaw/legislature/resolutions/PR8/PR8-007"/>
+    <rdf:_8 rdf:resource="https://law.chickasaw.net/us/nsn/chickasaw/legislature/resolutions/PR8/PR8-005"/>
+    <rdf:_9 rdf:resource="https://law.chickasaw.net/us/nsn/chickasaw/legislature/resolutions/PR8/PR8-003"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Seq"/>
+  </rdf:Description>
+</rdf:RDF>
