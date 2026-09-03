@@ -1,0 +1,175 @@
+{
+  "data": [
+    {
+      "doc": "Chickasaw Nation Code",
+      "path": "\u00a72-701.1",
+      "ptag": "section",
+      "cite": "Section 2-701.1",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/nsn/chickasaw/legislature/code/2-701.1",
+      "doc_mpath": "Chickasaw Nation Code|2|7|A|2-701.1|",
+      "lib_mpath": "chickasawnation/law-rdf|",
+      "reason": null
+    },
+    {
+      "doc": "Chickasaw Nation Code",
+      "path": "\u00a72-701.2",
+      "ptag": "section",
+      "cite": "Section 2-701.2",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/nsn/chickasaw/legislature/code/2-701.2",
+      "doc_mpath": "Chickasaw Nation Code|2|7|A|2-701.2|",
+      "lib_mpath": "chickasawnation/law-rdf|",
+      "reason": null
+    },
+    {
+      "doc": "Chickasaw Nation Code",
+      "path": "\u00a72-701.3",
+      "ptag": "section",
+      "cite": "Section 2-701.3",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/nsn/chickasaw/legislature/code/2-701.3",
+      "doc_mpath": "Chickasaw Nation Code|2|7|A|2-701.3|",
+      "lib_mpath": "chickasawnation/law-rdf|",
+      "reason": null
+    },
+    {
+      "doc": "Chickasaw Nation Code",
+      "path": "\u00a72-701.4",
+      "ptag": "section",
+      "cite": "Section 2-701.4",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/nsn/chickasaw/legislature/code/2-701.4",
+      "doc_mpath": "Chickasaw Nation Code|2|7|A|2-701.4|",
+      "lib_mpath": "chickasawnation/law-rdf|",
+      "reason": null
+    },
+    {
+      "doc": "Chickasaw Nation Code",
+      "path": "\u00a72-701.5",
+      "ptag": "section",
+      "cite": "Section 2-701.5",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/nsn/chickasaw/legislature/code/2-701.5",
+      "doc_mpath": "Chickasaw Nation Code|2|7|A|2-701.5|",
+      "lib_mpath": "chickasawnation/law-rdf|",
+      "reason": null
+    },
+    {
+      "doc": "Chickasaw Nation Code",
+      "path": "\u00a72-701.6",
+      "ptag": "section",
+      "cite": "Section 2-701.6",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/nsn/chickasaw/legislature/code/2-701.6",
+      "doc_mpath": "Chickasaw Nation Code|2|7|A|2-701.6|",
+      "lib_mpath": "chickasawnation/law-rdf|",
+      "reason": null
+    },
+    {
+      "doc": "Chickasaw Nation Code",
+      "path": "\u00a72-702.3",
+      "ptag": "section",
+      "cite": "Section 2-702.3",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/nsn/chickasaw/legislature/code/2-702.3",
+      "doc_mpath": "Chickasaw Nation Code|2|7|B|2-702.3|",
+      "lib_mpath": "chickasawnation/law-rdf|",
+      "reason": null
+    },
+    {
+      "doc": "Chickasaw Nation Code",
+      "path": "\u00a72-702.4",
+      "ptag": "section",
+      "cite": "Section 2-702.4",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/nsn/chickasaw/legislature/code/2-702.4",
+      "doc_mpath": "Chickasaw Nation Code|2|7|B|2-702.4|",
+      "lib_mpath": "chickasawnation/law-rdf|",
+      "reason": null
+    },
+    {
+      "doc": "Chickasaw Nation Code",
+      "path": "\u00a75-202.3",
+      "ptag": "section",
+      "cite": "Section 5-202.3",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/nsn/chickasaw/legislature/code/5-202.3",
+      "doc_mpath": "Chickasaw Nation Code|5|2|B|5-202.3|",
+      "lib_mpath": "chickasawnation/law-rdf|",
+      "reason": null
+    },
+    {
+      "statuses": [
+        "Element changed"
+      ],
+      "name": "PR43",
+      "url": "/us/nsn/chickasaw/legislature/resolutions/PR43",
+      "lib_mpath": "chickasawnation/law-rdf|us/nsn/chickasaw/legislature/resolutions|PR43|",
+      "docs_changes": {
+        "PR43-001": "Element added",
+        "PR43-002": "Element added"
+      },
+      "colls_changes": {},
+      "ptag": "collection"
+    },
+    {
+      "doc": "PR43-001",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element added",
+        "Element effective"
+      ],
+      "url": "/us/nsn/chickasaw/legislature/resolutions/PR43/PR43-001",
+      "doc_mpath": "PR43-001|",
+      "lib_mpath": "chickasawnation/law-rdf|us/nsn/chickasaw/legislature/resolutions|PR43|",
+      "reason": null
+    },
+    {
+      "doc": "PR43-002",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element added",
+        "Element effective"
+      ],
+      "url": "/us/nsn/chickasaw/legislature/resolutions/PR43/PR43-002",
+      "doc_mpath": "PR43-002|",
+      "lib_mpath": "chickasawnation/law-rdf|us/nsn/chickasaw/legislature/resolutions|PR43|",
+      "reason": null
+    }
+  ],
+  "publication_name": "publication/2026-09-03",
+  "codified_date": "2026-02-20",
+  "reasons": {
+    "PR43-001": [
+      "created",
+      "effective"
+    ],
+    "PR43-002": [
+      "created",
+      "effective"
+    ]
+  }
+}
