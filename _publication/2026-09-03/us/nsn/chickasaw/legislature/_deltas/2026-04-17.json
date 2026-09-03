@@ -1,0 +1,71 @@
+{
+  "data": [
+    {
+      "statuses": [
+        "Element changed"
+      ],
+      "name": "PR43",
+      "url": "/us/nsn/chickasaw/legislature/resolutions/PR43",
+      "lib_mpath": "chickasawnation/law-rdf|us/nsn/chickasaw/legislature/resolutions|PR43|",
+      "docs_changes": {
+        "PR43-004": "Element added",
+        "PR43-005": "Element added",
+        "PR43-006": "Element added"
+      },
+      "colls_changes": {},
+      "ptag": "collection"
+    },
+    {
+      "doc": "PR43-004",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/nsn/chickasaw/legislature/resolutions/PR43/PR43-004",
+      "doc_mpath": "PR43-004|",
+      "lib_mpath": "chickasawnation/law-rdf|us/nsn/chickasaw/legislature/resolutions|PR43|",
+      "reason": null
+    },
+    {
+      "doc": "PR43-005",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/nsn/chickasaw/legislature/resolutions/PR43/PR43-005",
+      "doc_mpath": "PR43-005|",
+      "lib_mpath": "chickasawnation/law-rdf|us/nsn/chickasaw/legislature/resolutions|PR43|",
+      "reason": null
+    },
+    {
+      "doc": "PR43-006",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/nsn/chickasaw/legislature/resolutions/PR43/PR43-006",
+      "doc_mpath": "PR43-006|",
+      "lib_mpath": "chickasawnation/law-rdf|us/nsn/chickasaw/legislature/resolutions|PR43|",
+      "reason": null
+    }
+  ],
+  "publication_name": "publication/2026-09-03",
+  "codified_date": "2026-04-17",
+  "reasons": {
+    "PR43-004": [
+      "created"
+    ],
+    "PR43-005": [
+      "created"
+    ],
+    "PR43-006": [
+      "created"
+    ]
+  }
+}
